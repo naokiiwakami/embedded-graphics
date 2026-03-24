@@ -28,7 +28,7 @@ pub use self::{
 };
 use crate::geometry::{Dimensions, Point};
 pub use embedded_graphics_core::primitives::PointsIter;
-pub use styled::{Styled, StyledDimensions, StyledDrawable};
+pub use styled::{Styled, StyledDimensions, StyledDrawable, StyledPixels};
 
 /// Primitive trait
 pub trait Primitive: Dimensions {
